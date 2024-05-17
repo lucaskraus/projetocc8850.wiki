@@ -5,5 +5,5 @@
 | Complexidade | Média |
 |  Pré-Condições |  O produto deve precificado corretamente |
 |  Pós-Condições |  A venda é registrada após a conclusão   |
-|  Ponto de Inclusão |  CS05 - Autenticação |
-|  Ponto de Extensão |  CS03 - Cadastrar Produto |
+|  Ponto de Inclusão |  UC05 - Autenticação |
+|  Ponto de Extensão |  UC03 - Cadastrar Produto |
