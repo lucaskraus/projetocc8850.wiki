@@ -1,1 +1,1 @@
-Welcome to the projetocc8850 wiki!
+Projeto desenvolvido para a disciplina de Simulação e Teste de Software. A Wiki deste repositório possui todas informações necessárias para execução e avaliação do projeto, bem como instrumentos e artefatos para a compreensão do estudo de caso analisado.
