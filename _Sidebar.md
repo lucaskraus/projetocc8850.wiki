@@ -1,6 +1,6 @@
 Home
 
-* [Home](https://github.com/lucaskraus/projeto-cc8850/wiki)
+* [Home](https://github.com/lucaskraus/projetocc8850/wiki)
 
 Casos de Uso
 
