@@ -5,7 +5,8 @@ Home
 Casos de Uso
 
 * [Diagrama](https://github.com/lucaskraus/projeto-cc8850/wiki/Caso-de-Uso)
-* [Especificação | UC01 - Cadastrar Cliente](https://github.com/lucaskraus/projeto-cc8850/wiki/Especifica%C3%A7%C3%A3o-UC01)
-* [Especificação | UC02 - Efetuar Venda](https://github.com/lucaskraus/projeto-cc8850/wiki/Especifica%C3%A7%C3%A3o-UC02)
-* [Especificação | UC03 - Cadastrar Produto](https://github.com/lucaskraus/projeto-cc8850/wiki/Especifica%C3%A7%C3%A3o-UC03)
-* [Especificação | UC04 - Emissão de Relatórios](https://github.com/lucaskraus/projeto-cc8850/wiki/Especifica%C3%A7%C3%A3o-UC04)
+* [Especificação | UC01 - Cadastrar Cliente](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC01)
+* [Especificação | UC02 - Efetuar Venda](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC02)
+* [Especificação | UC03 - Cadastrar Produto](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC03)
+* [Especificação | UC04 - Emissão de Relatórios](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC04)
+* [Especificação | UC05 - Autenticação](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC05)
