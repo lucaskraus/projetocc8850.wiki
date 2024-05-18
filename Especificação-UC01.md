@@ -8,7 +8,7 @@
 |  Ponto de Inclusão |  UC05 - Autenticação |
 |  Ponto de Extensão |  UC02 - Efetuar Venda |
 
-# Fluxo Principal
+### Fluxo Principal
 
 1. O operador preenche os dados do cliente na plataforma.
 2. O operador confirma o cadastro.
