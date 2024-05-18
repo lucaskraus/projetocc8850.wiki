@@ -3,7 +3,7 @@
 |  Ator | Operador  |
 | Sumário  | Cadastrar novo cliente na plataforma  |
 | Complexidade | Baixa |
-|  Pré-Condições |  O operador deve ter os dados necessários do cliente |
+|  Pré-Condições |  O operador deve ter todos os dados necessários do cliente |
 |  Pós-Condições |  O sistema deve salvar as informações do cliente  |
 |  Ponto de Inclusão |  UC05 - Autenticação |
 |  Ponto de Extensão |  UC02 - Efetuar Venda |
