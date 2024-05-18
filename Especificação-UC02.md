@@ -4,7 +4,7 @@
 | Sumário  | Efetuar a venda de um produto  |
 | Complexidade | Média |
 |  Pré-Condições |  O produto deve estar precificado corretamente |
-|  Pós-Condições |  A venda é registrada após a conclusão   |
+|  Pós-Condições |  A venda deve ser registrada após a conclusão   |
 |  Ponto de Inclusão |  UC05 - Autenticação |
 |  Ponto de Extensão |  UC03 - Cadastrar Produto |
 
