@@ -10,10 +10,16 @@
 
 ### Fluxo Principal
 
-1. O operador preenche os dados do cliente na plataforma.
-2. O operador confirma o cadastro.
-3. O sistema salva as informações do cliente.
+1. O operador valida o produto precificado.
+2. O sistema confirma a existência do produto.
+3. O operador recebe um valor para a respectiva venda.
+4. O operador confirma a venda do produto.
+5. O sistema salva as informações da venda.
 
 ### Fluxo Alternativo
 
-2.1. Caso o cliente seja corporativo, o operador adiciona CNPJ e Inscrição Estadual no cadastro.
+2.1. O sistema não confirma a existência produto pois o mesmo não está cadastrado corretamente.
+
+3.1. O operador recebe o valor maior que o necessário para a venda.
+3.2. O operador faz a devolução do troco.
+3.3. (Segue para o passo 4).
