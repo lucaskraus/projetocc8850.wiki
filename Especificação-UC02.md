@@ -3,7 +3,7 @@
 |  Ator | Operador  |
 | Sumário  | Efetuar a venda de um produto  |
 | Complexidade | Média |
-|  Pré-Condições |  O produto deve estar precificado corretamente |
+|  Pré-Condições |  O produto deve estar registrado corretamente no sistema |
 |  Pós-Condições |  A venda deve ser registrada após a conclusão   |
 |  Ponto de Inclusão |  UC05 - Autenticação |
 |  Ponto de Extensão |  UC03 - Cadastrar Produto |
