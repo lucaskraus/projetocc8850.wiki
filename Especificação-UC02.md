@@ -18,7 +18,7 @@
 
 ### Fluxo Alternativo
 
-2.1. O sistema não confirma a existência produto pois o mesmo não está cadastrado corretamente.
+2.1. O sistema não confirma a existência produto pois o mesmo não está cadastrado corretamente.<br>
 2.2. A venda não é concluída.
 
 ***
