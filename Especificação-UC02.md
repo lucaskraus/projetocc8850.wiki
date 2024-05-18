@@ -10,7 +10,7 @@
 
 ### Fluxo Principal
 
-1. O operador valida o produto precificado.
+1. O operador valida o produto no sistema.
 2. O sistema confirma a existência do produto.
 3. O operador recebe um valor para a respectiva venda.
 4. O operador confirma a venda do produto.
