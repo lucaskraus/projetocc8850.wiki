@@ -20,6 +20,8 @@
 
 2.1. O sistema não confirma a existência produto pois o mesmo não está cadastrado corretamente.
 
+***
+
 3.1. O operador recebe o valor maior que o necessário para a venda.<br>
 3.2. O operador faz a devolução do troco.<br>
 3.3. (Segue para o passo 4).<br>
