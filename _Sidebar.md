@@ -11,3 +11,5 @@ Casos de Uso
 * [Especificação | UC04 - Emissão de Relatórios](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC04)
 * [Especificação | UC05 - Autenticação](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC05)
 * [Domínio](https://github.com/lucaskraus/projetocc8850/wiki/Dom%C3%ADnio)
+
+Testes
