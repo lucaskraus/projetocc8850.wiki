@@ -9,7 +9,7 @@ mvn test
 
 A saída esperada é a seguinte:
 
-![image](https://github.com/lucaskraus/projetocc8850/assets/72233741/33ea4f0f-2f5c-417c-966a-2ed0c0ad6108)
+![Captura de tela 2024-05-31 224200](https://github.com/lucaskraus/projetocc8850/assets/72233741/202dc7be-0426-4638-a590-168307701a3b)
 
 A ação de execução de todos os testes também está presente na pipeline de CI/CD presente neste projeto.
 
