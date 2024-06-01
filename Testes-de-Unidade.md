@@ -1,5 +1,5 @@
 > [!TIP]
-> Todos os testes de unidade podem ser encontrados no seguinte endereço do projeto: [Testes](https://github.com/lucaskraus/projetocc8850/tree/testes/src/test/java)
+> Todos os testes de unidade podem ser encontrados no seguinte endereço do projeto:  [Testes](https://github.com/lucaskraus/projetocc8850/tree/testes/src/test/java)
 
 Para executar todos os testes, digite o seguinte comando na raiz do projeto:
 
