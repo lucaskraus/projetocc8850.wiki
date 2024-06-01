@@ -14,4 +14,4 @@ Casos de Uso
 
 Testes
 
-* [Testes Unitários](https://github.com/lucaskraus/projetocc8850/wiki/Testes-Unit%C3%A1rios)
+* [Testes de Unidade](https://github.com/lucaskraus/projetocc8850/wiki/Testes-de-Unidade)
