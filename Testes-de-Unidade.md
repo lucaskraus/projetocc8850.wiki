@@ -7,7 +7,9 @@ Para executar todos os testes, digite o seguinte comando na raiz do projeto:
 mvn test
 ```
 
-Para todas as classes presentes no projeto, foram escritos testes de unidade apropriados testando todos os métodos presentes nas classes. Por exemplo, o seguinte teste foi escrito para a classe ClienteCompra:
+A saída esperada é a seguinte:
 
-![teste](https://github.com/lucaskraus/projetocc8850/assets/72233741/77a7ecd6-c670-4c22-a4c1-e5059aecbb6e)
+![image](https://github.com/lucaskraus/projetocc8850/assets/72233741/33ea4f0f-2f5c-417c-966a-2ed0c0ad6108)
+
+A ação de execução de todos os testes também está presente na pipeline de CI/CD presente neste projeto.
 
