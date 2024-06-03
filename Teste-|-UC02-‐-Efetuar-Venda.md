@@ -1,5 +1,5 @@
 ### Caso de Teste ‐ UC02
-| IDENTIFICADOR DO CASO DE TESTE:  | Venda001 | |
+| IDENTIFICADOR DO CASO DE TESTE:  | Venda | |
 |:---|:---|:---|
 | **DESCRIÇÃO** | O operador efetua a venda de um produto no sistema | |
 | **PRÉ-CONDIÇÕES:** | **AÇÕES DO USUÁRIO:** | **PÓS-CONDIÇÕES** |
