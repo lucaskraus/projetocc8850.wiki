@@ -1,5 +1,5 @@
 ### Caso de Teste ‐ UC01
-| IDENTIFICADOR DO CASO DE TESTE:  | Cadastro001 | |
+| IDENTIFICADOR DO CASO DE TESTE:  | CadCliente | |
 |:---|:---|:---|
 | **DESCRIÇÃO** | O operador realiza o cadastro de um novo cliente no sistema | |
 | **PRÉ-CONDIÇÕES:** | **AÇÕES DO USUÁRIO:** | **PÓS-CONDIÇÕES** |
