@@ -3,7 +3,7 @@
 |:---|:---|:---|
 | **DESCRIÇÃO** | O operador se autentica no sistema. | |
 | **PRÉ-CONDIÇÕES:** | **AÇÕES DO USUÁRIO:** | **PÓS-CONDIÇÕES** |
-| - O operador deve ter credenciais válidas no sistema. <br> | 1. O operador insere suas credenciais no sistema. <br> 2. O sistema valida as credenciais do operador. <br> 3. O sistema concede acesso ao operador para as suas funcionalidades. |
+| - O operador deve ter credenciais válidas no sistema. <br> | 1. O operador insere suas credenciais no sistema. <br> 2. O sistema valida as credenciais do operador. <br> | - O sistema concede acesso ao operador para as suas funcionalidades. |
 | **CRITÉRIO DE SUCESSO** | | |
 | 1. Validação: As credenciais do operador foram inseridas corretamente. <br> 2. Autenticação: O sistema valida as credenciais do operador. <br> 3. Acesso: O operador tem acesso às funcionalidades do sistema. <br> 3. Fluxo Alternativo: Em caso de credenciais inválidas, o sistema notifica que as credenciais são inválidas e retorna ao passo 1. | | |
 
