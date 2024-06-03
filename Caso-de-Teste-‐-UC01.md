@@ -1,8 +1,8 @@
 | Id Cenário | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |:---|:---|:---|:---|:---|:---|:---|:---|
 | ID | Vale | Vale | Vale | Vale | Vale | Vale | Vale |
-| Nome/ Razão Social | Vale | Vale | Não Vale | Vale | Vale | Vale | Vale |
-| Dt. Nascimento/Fundação | Vale  | Vale | Vale | Não Vale | Vale | Vale | Vale |
+| Nome/ R. Soc.| Vale | Vale | Não Vale | Vale | Vale | Vale | Vale |
+| Dt. Nasc/Fund| Vale  | Vale | Vale | Não Vale | Vale | Vale | Vale |
 | Tipo de Pessoa | Fisica| Júridica | Fisica | Júridica | Fisica | Júridica |Júridica 
 | CPF | Vale  | - | - | - | Não Vale | -| - |
 | CNPJ | - | Vale | - | - | - | Não Vale | Vale 
