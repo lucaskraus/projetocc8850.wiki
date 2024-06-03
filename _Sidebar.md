@@ -15,7 +15,7 @@ Casos de Uso
 Casos de Teste
 
 * [Teste | UC01 - Cadastrar Cliente](https://github.com/lucaskraus/projetocc8850/wiki/Caso-de-Teste-%E2%80%90-UC01)
- * teste
+** [Teste | UC01 - Cadastrar Cliente](https://github.com/lucaskraus/projetocc8850/wiki/Caso-de-Teste-%E2%80%90-UC01)
 * [Teste | UC02 - Efetuar Venda](https://github.com/lucaskraus/projetocc8850/wiki/Caso-de-Teste-%E2%80%90-UC02)
 * [Teste | UC03 - Cadastrar Produto](https://github.com/lucaskraus/projetocc8850/wiki/Caso-de-Teste-%E2%80%90-UC03)
 * [Teste | UC04 - Emissão de Relatórios](https://github.com/lucaskraus/projetocc8850/wiki/Caso-de-Teste-%E2%80%90-UC04)
