@@ -8,7 +8,7 @@ Casos de Uso
 * [Especificação | UC01 - Cadastrar Cliente](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC01)
 * [Especificação | UC02 - Efetuar Venda](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC02)
 * [Especificação | UC03 - Cadastrar Produto](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC03)
-* [Especificação | UC04 - Emissão de Relatórios](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC04)
+* [Especificação | UC04 - Emissão de Relatórios](https://github.com/lucaskraus/projetocc8850/wiki/Teste-%7C-UC04-%E2%80%90-Emiss%C3%A3o-de-Relat%C3%B3rios)
 * [Especificação | UC05 - Autenticação](https://github.com/lucaskraus/projetocc8850/wiki/Especifica%C3%A7%C3%A3o-UC05)
 * [Domínio](https://github.com/lucaskraus/projetocc8850/wiki/Dom%C3%ADnio)
 
