@@ -1,4 +1,4 @@
-### Caso de Teste ‐ UC01
+### Caso de Teste ‐ UC03
 | IDENTIFICADOR DO CASO DE TESTE:  | CadProduto| |
 |:---|:---|:---|
 | **DESCRIÇÃO** | O operador cadastra um novo produto no sistema | |
@@ -8,7 +8,7 @@
 | 1. Validação: O campo "Descrição" foi preenchido corretamente. <br> 2. Validação: O campo "Valor" foi preenchido corretamente e de forma numérica. <br> 3. Registro: As informações do produto foram salvas corretamente no sistema. <br> 4. Confirmação: O sistema gera um ID para o produto e confirma o cadastro.| | |
 
 
-### Tabela de Decisão ‐ UC01
+### Tabela de Decisão ‐ UC03
 | Id Cenário | 1 | 2 | 3 |
 |:---|:---|:---|:---|
 | ID | Vale | Vale | Vale |
