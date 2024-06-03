@@ -1,9 +1,12 @@
 |   | UC01 - Cadastrar Cliente   |
 |---|---|
-|  Id Cenário | 1 |
-| ID | Vale |
-| Nome/ Razão Social | Vale |
-| Dt. Nascimento/Fundação | Vale  |
-| Radio_Button_fisica/juridica | Vale  |
-| Tecla | SALVAR  |
-| Pós-Condição | Cadastrado |
+|  Id Cenário | 1 | 2 |
+| ID | Vale | Vale |
+| Nome/ Razão Social | Vale | Vale |
+| Dt. Nascimento/Fundação | Vale  | Vale |
+| Tipo de Pessoa | Fisica| Júridica | 
+| CPF | Vale  | - |
+| CNPJ | - | Vale |
+| Insc.| - | Vale |
+| Tecla | SALVAR  | SALVAR | 
+| Pós-Condição | Cliente Cadastrado | Cliente Cadastrado |
