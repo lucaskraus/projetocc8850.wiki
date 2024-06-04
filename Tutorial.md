@@ -6,7 +6,11 @@ mvn test
 
 A aplicação possui usuários previamente cadastrados no banco de dados que podem ser usados para realizar as interações na interface. Exemplos abaixo:
 
-| Usuário  | Senha   | Privilégio |
+| Usuário  | Senha  | Privilégio |
+| --- | --- | --- |
 | christian | teste | Operador |
+| --- | --- | --- |
 | paulo  | teste | Administrador |
+
+
 
