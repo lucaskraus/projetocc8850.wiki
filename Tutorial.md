@@ -3,3 +3,6 @@ Para testar a aplicação de maneira local, se faz necessário executar a classe
 ```
 mvn test
 ```
+
+A aplicação possui usuários previamente cadastrados no banco de dados que podem ser usados para realizar as interações na interface. São eles:
+
