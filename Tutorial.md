@@ -1,7 +1,7 @@
-Para testar a aplicação de maneira local, se faz necessário clonar o repositório e executar a classe "Principal", que através da raiz do projeto, pode ser iniciada através do seguinte comando:
+Para testar a aplicação de maneira local, após a execução da build através da pipeline de CI, se faz necessário executar o seguinte comando:
 
 ```
-mvn test
+java -jar target/projeto-1.0-SNAPSHOT.jar
 ```
 
 A aplicação possui usuários previamente cadastrados no banco de dados que podem ser usados para realizar as interações na interface. Exemplos abaixo:
