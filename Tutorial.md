@@ -11,8 +11,8 @@ A aplicação possui usuários previamente cadastrados no banco de dados que pod
 
 | Usuário  | Senha  | Privilégio |
 |---|---| ---|
-| christian | teste | Operador |
-| paulo  | teste | Administrador |
+| christian | teste | Administrador |
+| paulo  | teste | Operador |
 
 
 
