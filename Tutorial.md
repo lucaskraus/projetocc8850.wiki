@@ -4,7 +4,7 @@
 Para testar a aplicação de maneira local, execute o seguinte comando:
 
 ```
-java -jar target/projeto-1.0-SNAPSHOT.jar
+java -jar target/projeto-1.0-SNAPSHOT-jar-with-dependencies.jar
 ```
 
 A aplicação possui usuários previamente cadastrados no banco de dados que podem ser usados para realizar as interações na interface. Exemplos abaixo:
