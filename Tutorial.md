@@ -1,4 +1,4 @@
-Para testar a aplicação de maneira local, após a execução da build através da pipeline de CI, se faz necessário executar o seguinte comando:
+Para testar a aplicação de maneira local, se faz necessário executar o seguinte comando:
 
 ```
 java -jar target/projeto-1.0-SNAPSHOT.jar
